@@ -565,16 +565,17 @@ body {
 }
 
 .navbar {
-  width: min(1120px, calc(100% - 32px));
+  width: 80%;
   box-sizing: border-box;
-  padding: 16px 20px;
-  margin: 12px auto 0;
-  border: 1px solid rgba(0, 186, 227, 0.12);
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
-  border-radius: 16px;
+  padding: 50px 30px 1px;
+  margin: 10px auto 0;
+  border: 0;
+  background: #fff;
+  box-shadow: 0 0px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  position: sticky;
+  top: 10px;
+  z-index: 1000;
 }
 
 .navbar > span {
