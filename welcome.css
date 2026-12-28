@@ -52,7 +52,7 @@ user-profile {
     Display: grid;
     Grid-template-columns: 1fr 1.5fr;
     Align-items: center;
-    Gap: 100px;
+    Gap: 30px;
    
 }
 
