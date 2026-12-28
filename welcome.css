@@ -9,7 +9,7 @@
     Background: #fff;
     Box-shadow: 0 0px 15px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
-    margin-top: 10px;
+    margin-top: 24px;
 
     position: sticky;
     top: 10px;
@@ -532,8 +532,8 @@ overflow: hidden;
 }
 
 .gallery {
-  width: min(250px, calc(25% - 16px));
-  min-width: 190px;
+  width: min(220px, calc(25% - 12px));
+  min-width: 170px;
   height: auto;
   padding: 12px;
   box-sizing: border-box;
@@ -551,7 +551,7 @@ overflow: hidden;
 }
 
 .galleryindiv {
-  height: 210px;
+  height: 180px;
   border-radius: 12px;
   background: #f1f5f9;
 }
